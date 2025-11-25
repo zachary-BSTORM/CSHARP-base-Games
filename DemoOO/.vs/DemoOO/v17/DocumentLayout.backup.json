@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\staticmethode\\affichagestatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\staticmethode\\affichagestatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\staticmethode\\staticcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\staticmethode\\staticcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\new\\listpokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\new\\listpokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\models\\joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\models\\joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\new\\gamestarting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\new\\gamestarting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\new\\staticmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\new\\staticmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\new\\ennemi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\new\\ennemi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\newinterface\\iplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\newinterface\\iplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|c:\\users\\boual\\desktop\\bstorm\\back-end\\c#\\prepaorient\u00E9objet\\pokemon2\\demooo\\demooo\\new\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{333E6DD3-53CD-4FBF-8E73-DEBC825A5590}|DemoOO\\DemoOO.csproj|solutionrelative:demooo\\new\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameStarting.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\GameStarting.cs",
+              "RelativeDocumentMoniker": "DemoOO\\New\\GameStarting.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\GameStarting.cs",
+              "RelativeToolTip": "DemoOO\\New\\GameStarting.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T21:57:51.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pokemon.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Models\\Pokemon.cs",
+              "RelativeDocumentMoniker": "DemoOO\\Models\\Pokemon.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Models\\Pokemon.cs",
+              "RelativeToolTip": "DemoOO\\Models\\Pokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T21:56:34.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AffichageStatic.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\StaticMethode\\AffichageStatic.cs",
+              "RelativeDocumentMoniker": "DemoOO\\StaticMethode\\AffichageStatic.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\StaticMethode\\AffichageStatic.cs",
+              "RelativeToolTip": "DemoOO\\StaticMethode\\AffichageStatic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:04:17.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StaticCombat.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\StaticMethode\\StaticCombat.cs",
+              "RelativeDocumentMoniker": "DemoOO\\StaticMethode\\StaticCombat.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\StaticMethode\\StaticCombat.cs",
+              "RelativeToolTip": "DemoOO\\StaticMethode\\StaticCombat.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:10:19.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\NewInterface\\IPlayer.cs",
+              "RelativeDocumentMoniker": "DemoOO\\NewInterface\\IPlayer.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\NewInterface\\IPlayer.cs",
+              "RelativeToolTip": "DemoOO\\NewInterface\\IPlayer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:02:43.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Joueur.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Models\\Joueur.cs",
+              "RelativeDocumentMoniker": "DemoOO\\Models\\Joueur.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Models\\Joueur.cs",
+              "RelativeToolTip": "DemoOO\\Models\\Joueur.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA+wAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:24:45.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StaticMenu.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\StaticMenu.cs",
+              "RelativeDocumentMoniker": "DemoOO\\New\\StaticMenu.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\StaticMenu.cs",
+              "RelativeToolTip": "DemoOO\\New\\StaticMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:01:05.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Program.cs",
+              "RelativeDocumentMoniker": "DemoOO\\Program.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\Program.cs",
+              "RelativeToolTip": "DemoOO\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:21:33.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ennemi.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\Ennemi.cs",
+              "RelativeDocumentMoniker": "DemoOO\\New\\Ennemi.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\Ennemi.cs",
+              "RelativeToolTip": "DemoOO\\New\\Ennemi.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T21:57:15.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListPokemon.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\ListPokemon.cs",
+              "RelativeDocumentMoniker": "DemoOO\\New\\ListPokemon.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\ListPokemon.cs",
+              "RelativeToolTip": "DemoOO\\New\\ListPokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:00:10.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Tools.cs",
+              "DocumentMoniker": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\Tools.cs",
+              "RelativeDocumentMoniker": "DemoOO\\New\\Tools.cs",
+              "ToolTip": "C:\\Users\\boual\\Desktop\\BStorm\\Back-End\\C#\\PrepaOrient\u00E9Objet\\Pokemon2\\DemoOO\\DemoOO\\New\\Tools.cs",
+              "RelativeToolTip": "DemoOO\\New\\Tools.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T22:01:17.547Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 272,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaseDeJeu", "BaseDeJeu\BaseDeJeu.csproj", "{90A63C1C-A0DD-4EED-9C10-DF3D96BC9F8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuDuNombreProjet", "JeuDuNombreProjet\JeuDuNombreProjet.csproj", "{8891C871-0A28-4FDC-84E7-A3734B87BF29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tools", "Tools\Tools.csproj", "{180B6AA1-AAB7-438C-840E-055866F49073}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuDeDes", "JeuDeDes\JeuDeDes.csproj", "{45AFCA4C-BCE3-4B84-AE42-4D5E2D78ACDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuxPierrePapierCiseaux", "JeuxPierrePapierCiseaux\JeuxPierrePapierCiseaux.csproj", "{8B33ADC3-A863-4D13-AE26-829AF98541F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuDeMemoire", "JeuDeMemoire\JeuDeMemoire.csproj", "{1ABC6343-7423-4D65-9B54-397BD2A64971}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoOO", "DemoOO\DemoOO\DemoOO.csproj", "{0B73900D-05CB-E277-8683-2337745F3EE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90A63C1C-A0DD-4EED-9C10-DF3D96BC9F8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90A63C1C-A0DD-4EED-9C10-DF3D96BC9F8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90A63C1C-A0DD-4EED-9C10-DF3D96BC9F8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90A63C1C-A0DD-4EED-9C10-DF3D96BC9F8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8891C871-0A28-4FDC-84E7-A3734B87BF29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8891C871-0A28-4FDC-84E7-A3734B87BF29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8891C871-0A28-4FDC-84E7-A3734B87BF29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8891C871-0A28-4FDC-84E7-A3734B87BF29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{180B6AA1-AAB7-438C-840E-055866F49073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{180B6AA1-AAB7-438C-840E-055866F49073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{180B6AA1-AAB7-438C-840E-055866F49073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{180B6AA1-AAB7-438C-840E-055866F49073}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45AFCA4C-BCE3-4B84-AE42-4D5E2D78ACDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45AFCA4C-BCE3-4B84-AE42-4D5E2D78ACDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45AFCA4C-BCE3-4B84-AE42-4D5E2D78ACDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45AFCA4C-BCE3-4B84-AE42-4D5E2D78ACDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B33ADC3-A863-4D13-AE26-829AF98541F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B33ADC3-A863-4D13-AE26-829AF98541F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B33ADC3-A863-4D13-AE26-829AF98541F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B33ADC3-A863-4D13-AE26-829AF98541F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1ABC6343-7423-4D65-9B54-397BD2A64971}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ABC6343-7423-4D65-9B54-397BD2A64971}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ABC6343-7423-4D65-9B54-397BD2A64971}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ABC6343-7423-4D65-9B54-397BD2A64971}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B73900D-05CB-E277-8683-2337745F3EE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B73900D-05CB-E277-8683-2337745F3EE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B73900D-05CB-E277-8683-2337745F3EE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B73900D-05CB-E277-8683-2337745F3EE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81DEF854-CFDC-4CB4-9D11-745745481EED}
+	EndGlobalSection
+EndGlobal

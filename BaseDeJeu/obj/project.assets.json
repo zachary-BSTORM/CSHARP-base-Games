@@ -1,0 +1,207 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "DemoOO/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/DemoOO.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DemoOO.dll": {}
+        }
+      },
+      "JeuDeDes/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Tools": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/JeuDeDes.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuDeDes.dll": {}
+        }
+      },
+      "JeuDeMemoire/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/JeuDeMemoire.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuDeMemoire.dll": {}
+        }
+      },
+      "JeuDuNombreProjet/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Tools": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/JeuDuNombreProjet.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuDuNombreProjet.dll": {}
+        }
+      },
+      "JeuxPierrePapierCiseaux/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Tools": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/JeuxPierrePapierCiseaux.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuxPierrePapierCiseaux.dll": {}
+        }
+      },
+      "Tools/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Tools.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tools.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DemoOO/1.0.0": {
+      "type": "project",
+      "path": "../DemoOO/DemoOO/DemoOO.csproj",
+      "msbuildProject": "../DemoOO/DemoOO/DemoOO.csproj"
+    },
+    "JeuDeDes/1.0.0": {
+      "type": "project",
+      "path": "../JeuDeDes/JeuDeDes.csproj",
+      "msbuildProject": "../JeuDeDes/JeuDeDes.csproj"
+    },
+    "JeuDeMemoire/1.0.0": {
+      "type": "project",
+      "path": "../JeuDeMemoire/JeuDeMemoire.csproj",
+      "msbuildProject": "../JeuDeMemoire/JeuDeMemoire.csproj"
+    },
+    "JeuDuNombreProjet/1.0.0": {
+      "type": "project",
+      "path": "../JeuDuNombreProjet/JeuDuNombreProjet.csproj",
+      "msbuildProject": "../JeuDuNombreProjet/JeuDuNombreProjet.csproj"
+    },
+    "JeuxPierrePapierCiseaux/1.0.0": {
+      "type": "project",
+      "path": "../JeuxPierrePapierCiseaux/JeuxPierrePapierCiseaux.csproj",
+      "msbuildProject": "../JeuxPierrePapierCiseaux/JeuxPierrePapierCiseaux.csproj"
+    },
+    "Tools/1.0.0": {
+      "type": "project",
+      "path": "../Tools/Tools.csproj",
+      "msbuildProject": "../Tools/Tools.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "DemoOO >= 1.0.0",
+      "JeuDeDes >= 1.0.0",
+      "JeuDeMemoire >= 1.0.0",
+      "JeuDuNombreProjet >= 1.0.0",
+      "JeuxPierrePapierCiseaux >= 1.0.0",
+      "Tools >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\ZB\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\BaseDeJeu\\BaseDeJeu.csproj",
+      "projectName": "BaseDeJeu",
+      "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\BaseDeJeu\\BaseDeJeu.csproj",
+      "packagesPath": "C:\\Users\\ZB\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\BaseDeJeu\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\ZB\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\DemoOO\\DemoOO\\DemoOO.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\DemoOO\\DemoOO\\DemoOO.csproj"
+            },
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDeDes\\JeuDeDes.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDeDes\\JeuDeDes.csproj"
+            },
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDeMemoire\\JeuDeMemoire.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDeMemoire\\JeuDeMemoire.csproj"
+            },
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDuNombreProjet\\JeuDuNombreProjet.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuDuNombreProjet\\JeuDuNombreProjet.csproj"
+            },
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuxPierrePapierCiseaux\\JeuxPierrePapierCiseaux.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\JeuxPierrePapierCiseaux\\JeuxPierrePapierCiseaux.csproj"
+            },
+            "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\Tools\\Tools.csproj": {
+              "projectPath": "C:\\Users\\ZB\\Desktop\\Bstorm\\Back-End\\C#\\OrientéObjet\\BaseDeJeu\\Tools\\Tools.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
